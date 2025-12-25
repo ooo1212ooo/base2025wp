@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="汎用HTMLスターターテンプレート">
+<title>サイトタイトル</title>
+
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+<!-- Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+<!-- CSS -->
+<link rel="stylesheet" href="cmn/css/reset.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="header_wrap">
+<div class="header_wrap_inner container">
+<h1 class="logo">LOGO</h1>
+
+
+<nav class="nav_wrap">
+<ul class="nav_list">
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</nav>
+
+
+<button class="hamburger_btn" aria-label="menu">
+<span></span><span></span><span></span>
+</button>
+</div>
+</header>
+
+
+<!-- Swiper -->
+<section class="swiper_wrap js_fade">
+<div class="swiper main_swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">Slide 1</div>
+<div class="swiper-slide">Slide 2</div>
+<div class="swiper-slide">Slide 3</div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+</section>
+
+
+<!-- Tabs -->
+<section id="about" class="tab_wrap container js_fade">
+<div class="tab_btns">
+<button class="tab_btn is_active" data-tab="tab_1">Tab 1</button>
+<button class="tab_btn" data-tab="tab_2">Tab 2</button>
+<button class="tab_btn" data-tab="tab_3">Tab 3</button>
+</div>
+<div class="tab_contents">
+<div id="tab_1" class="tab_content is_active">Tab Content 1</div>
+<div id="tab_2" class="tab_content">Tab Content 2</div>
+<div id="tab_3" class="tab_content">Tab Content 3</div>
+</div>
+</section>
+
+
+<!-- Features -->
+<section id="features" class="features_wrap container js_fade">
+<h2 class="section_title">Features</h2>
+<div class="features_list">
+<div class="features_item">Feature 1</div>
+<div class="features_item">Feature 2</div>
+<div class="features_item">Feature 3</div>
+</div>
+</section>
+
+
+<!-- Accordion -->
+<section id="faq" class="accordion_wrap container js_fade">
+<div class="accordion_item">
+<button class="accordion_title">Q. よくある質問</button>
+<div class="accordion_content">A. 回答テキスト</div>
+</div>
+<div class="accordion_item">
+<button class="accordion_title">Q. よくある質問</button>
+<div class="accordion_content">A. 回答テキスト</div>
+</div>
+</section>
+
+
+<footer class="footer_wrap">
+<small>&copy; 2025 SITE NAME</small>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="cmn/js/common.js"></script>
+</body>
+</html>
